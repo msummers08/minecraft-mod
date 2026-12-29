@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "indoorlight",
+  "version": "1.0.0",
+  "name": "Indoor Smooth Lighting",
+  "description": "Smooth lighting only when you are under a roof. Press B to toggle.",
+  "environment": "client",
+  "entrypoints": { "client": ["indoorlight.IndoorLight"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "fabric-api": "*" }
+}
